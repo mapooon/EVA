@@ -31,6 +31,13 @@ This repository contains:
 Training always uses cached tokenizer posterior moments. Tokenizers are not loaded during
 training.
 
+## Follow Up Work
+| Year | Research | Link |
+|---|---|---|
+2026 | EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders | [[Paper](https://arxiv.org/abs/2612.11716)] [[Project](https://anantarb.github.io/assets/html/evatalk.html)] [[Code](https://github.com/anantarb/EVATalk)]
+2026 | MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders | [[Paper](https://arxiv.org/abs/2612.07664)] [[Project](https://highbridge75.github.io/MotionEVAPage/)] [[Code](https://github.com/highbridge75/MotionEVA)]
+
+
 ## Model Variants
 
 The architecture is selected only by `model.size`. Individual width, depth, and head-count
